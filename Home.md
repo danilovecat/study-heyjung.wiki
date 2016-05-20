@@ -3,6 +3,6 @@
 
 ## atom
 
-* atom 설치방법
-* ement 설치방법
-*  ement 사용방법
+* [[atom 설치방법]]
+* [[ement 설치방법]]
+* [[ement 사용방법]]
